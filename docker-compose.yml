@@ -1,0 +1,6 @@
+services:
+  web:
+    image: webimage
+    container_name: webcontainer
+    ports:
+      - "8080:80"
